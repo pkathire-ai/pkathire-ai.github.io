@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: MS AI at University of Southern California
+subtitle: MS AI at University of Southern California, Los Angeles
 
 profile:
   align: right
@@ -28,7 +28,7 @@ latest_posts:
 
 <b>I am a First Year MS AI Student in the [Viterbi School of Engineering](https://viterbischool.usc.edu/) at the University of Southern California. My interests broadly lie in trustworthy AI, LLMs, Agentic AI, RAG, AI Governance, Recommendation Systems and Distributed ML systems.
 
-<b>Prior to joining USC, I worked as a Senior AI Engineer at IBM, where I developed enterprise-scale generative AI solutions using the watsonx platform. My work focused on agentic AI systems, AI governance, retrieval-augmented generation, and responsible AI for global clients across the EMEA region. Before IBM, I worked as a Software Development Engineer at ZopSmart, building scalable cloud-native backend systems and distributed microservices.
+<b>Prior to joining USC, I worked as a AI Engineer at IBM, where I developed enterprise-scale generative AI solutions using the watsonx platform. My work focused on agentic AI systems, AI governance, retrieval-augmented generation, and responsible AI for global clients across the EMEA region. Before IBM, I worked as a Software Development Engineer at ZopSmart, building scalable cloud-native backend systems and distributed microservices.
 
 I graduated with a Bachelors of Technology (B.Tech) in Computer Science from SRM Institute of Science and Technology, India in May 2022.
 

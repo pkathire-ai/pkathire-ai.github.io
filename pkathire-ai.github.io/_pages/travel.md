@@ -8,4 +8,4 @@ nav_order: 3
 ---
 
 
-<b>Check out more on my [Instagram Art Page](https://www.instagram.com/prasathk.11/)!
+<b>Check out more on my [Instagram Page](https://www.instagram.com/prasathk.11/)!
