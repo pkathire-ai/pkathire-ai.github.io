@@ -1,4 +1,4 @@
----
+<!-- ---
 layout: page
 permalink: /blog/
 title: Blogs
@@ -14,10 +14,21 @@ scholar:
 
 <!-- Bibsearch Feature -->
 
-{% include bib_search.liquid %}
+<!-- {% include bib_search.liquid %}
 
 <div class="publications">
 
 {% bibliography %}
 
-</div>
+</div> --> -->
+
+
+---
+layout: page
+permalink: /Blogs/
+title: Blogs
+---
+
+<script>
+  window.location.replace("/");
+</script>
